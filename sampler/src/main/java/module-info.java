@@ -7,15 +7,13 @@ module atlantafx.sampler {
     requires static org.jspecify;
 
     requires atlantafx.base;
-    requires atlantafx.decorations;
-    requires atlantafx.spins;
+    requires static atlantafx.decorations;
 
     requires javafx.graphics;
     requires javafx.controls;
     requires java.desktop;
     requires java.prefs;
-    requires java.net.http;
-    requires javafx.swing;
+    requires static javafx.swing;
     requires javafx.media;
     requires javafx.web;
     requires javafx.fxml;
@@ -26,10 +24,9 @@ module atlantafx.sampler {
     requires org.kordamp.ikonli.feather;
     requires org.kordamp.ikonli.material2;
 
-    requires fr.brouillard.oss.cssfx;
-    requires devtoolsfx.gui;
-    requires datafaker;
-    requires javafx.base;
+    requires static fr.brouillard.oss.cssfx;
+    requires static devtoolsfx.gui;
+    requires static datafaker;
 
     exports atlantafx.sampler;
     exports atlantafx.sampler.fake.domain;
@@ -39,6 +36,8 @@ module atlantafx.sampler {
     exports atlantafx.sampler.page.general;
     exports atlantafx.sampler.page.components;
     exports atlantafx.sampler.page.showcase;
+    exports atlantafx.sampler.page.showcase.filemanager;
+    exports atlantafx.sampler.page.showcase.musicplayer;
     exports atlantafx.sampler.theme;
     exports atlantafx.sampler.util;
 

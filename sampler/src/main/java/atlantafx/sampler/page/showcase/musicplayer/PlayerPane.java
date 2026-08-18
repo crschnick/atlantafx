@@ -12,7 +12,6 @@ import static atlantafx.sampler.page.showcase.musicplayer.MediaFile.Metadata.NO_
 import static atlantafx.sampler.page.showcase.musicplayer.MediaFile.Metadata.NO_IMAGE;
 import static atlantafx.sampler.page.showcase.musicplayer.MediaFile.Metadata.NO_TITLE;
 import static atlantafx.sampler.page.showcase.musicplayer.Utils.formatDuration;
-import static atlantafx.sampler.page.showcase.musicplayer.Utils.getDominantColor;
 import static java.lang.Double.MAX_VALUE;
 import static javafx.geometry.Orientation.VERTICAL;
 import static javafx.geometry.Pos.CENTER;
@@ -259,7 +258,6 @@ final class PlayerPane extends VBox {
             mediaPlayer.setOnReady(() -> {
                 Image image = getTag(media, "image", Image.class, NO_IMAGE);
                 coverImage.setFill(new ImagePattern(image));
-                model.setBackgroundColor(image != NO_IMAGE ? getDominantColor(image, 1.0) : null);
 
                 trackTitle.setText(getTag(media, "title", String.class, NO_TITLE));
                 trackArtist.setText(getTag(media, "artist", String.class, NO_ARTIST));
